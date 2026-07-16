@@ -1,0 +1,1 @@
+echo "*.exe`n.vscode/`nDefault/" > .gitignore
